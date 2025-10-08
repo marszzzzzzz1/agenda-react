@@ -1,0 +1,137 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f0f2f5;
+  color: #333;
+}
+
+.App {
+  max-width: 1200px; /* Aumenta el ancho del contenedor principal */
+  margin: 50px auto; /* Centra el contenedor principal */
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #212529;
+}
+
+h2 {
+  color: #2e7d32;
+}
+
+.flex-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.card-add {
+  flex-shrink: 0;
+  width: 350px; /* Ancho fijo para el formulario */
+  height: min-content;
+}
+
+.card-list {
+  flex-grow: 1; /* Ocupa el espacio restante */
+  width: 100%;
+}
+
+.card-header-add, .card-header-list {
+  background-color: #e8f5e9;
+  padding: 20px;
+  border-bottom: 2px solid #c8e6c9;
+}
+
+.card-header-add h2, .card-header-list h2 {
+  margin: 0;
+  color: #2e7d32;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.form-space {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  box-sizing: border-box;
+  background-color: #fff;
+  color: #333;
+}
+
+button {
+  padding: 12px;
+  background-color: #43a047;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #388e3c;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+.contact-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #333;
+  table-layout: fixed; /* Esto es clave para que las columnas tengan el mismo ancho */
+}
+
+.contact-table th, .contact-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden; /* Oculta cualquier texto que se desborde */
+  text-overflow: ellipsis; /* Añade puntos suspensivos si el texto es muy largo */
+}
+
+.contact-table th {
+  background-color: #f2f2f2;
+}
+
+.contact-table tbody tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+.empty-message {
+  text-align: center;
+  color: #9e9e9e;
+  padding: 50px 0;
+}
+
+.loading-message {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+}
